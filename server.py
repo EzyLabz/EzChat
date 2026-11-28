@@ -7,7 +7,8 @@ import redis
 app = Flask(__name__)
 
 # Connects to your permanent Upstash Redis database
-r = redis.from_url(os.environ.get("REDIS_URL"), decode_responses=True)
+redis_url = os.environ.get("REDIS_URL", "").strip().strip('"').strip("'")
+r = redis.from_url(redis_url, decode_responses=True)
 
 # Seed fake NPCs once if database has no users yet
 if not r.exists("users"):
