@@ -15,6 +15,9 @@ A lightweight, real-time terminal chat app built with Python, Flask, and Redis. 
    pip install requests
    ```
 3. Open `client.py` and make sure `SERVER_URL` is set to the live server address.
+```python
+SERVER_URL=https://ezchat-s8c7.onrender.com
+```
 4. Start chatting:
    ```bash
    python client.py
