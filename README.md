@@ -13,6 +13,7 @@ A lightweight, real-time terminal chat app built with Python, Flask, and Redis. 
 2. Install the required library:
    ```bash
    pip install requests
+   pip install msvcrt
    ```
 3. Open `client.py` and make sure `SERVER_URL` is set to the live server address.
 ```python
