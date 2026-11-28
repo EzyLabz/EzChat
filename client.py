@@ -1,7 +1,7 @@
-import requests
+VERimport requests
 
 # Replace this with your live Deplexo app URL!
-SERVER_URL = "http://127.0.0.1:8080"
+SERVER_URL = "SERVER_URL"
 
 def show_users():
     users = requests.get(f"{SERVER_URL}/users").json()
